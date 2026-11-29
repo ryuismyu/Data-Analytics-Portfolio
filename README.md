@@ -4,7 +4,7 @@ Here are some of my key projects demonstrating my skills in **Power BI, Excel, a
 
 ## Projects
 
-### 1️) [Superstore Sales Analysis](https://github.com/ryuismyu/Superstore-Sales-Analysis)  
+### 2. [Superstore Sales Analysis](https://github.com/ryuismyu/Superstore-Sales-Analysis)  
 This dashboard provides a detailed analysis of Superstore sales data across time, regions, and product categories. Once downloaded, viewers can filter by year, region, and  state to explore top selling categoreis and moniter key KPIs such as Total sales, number of orders, and average order value. The dataset was cleaned using excel and built using Power BI where I used DAX measures to make key KPIs and business insights possible.
 
 ![Superstore Dashboard](https://raw.githubusercontent.com/ryuismyu/Superstore-Sales-Analysis/main/dashboard/dashboard_screenshot.png)
